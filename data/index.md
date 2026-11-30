@@ -58,5 +58,5 @@ Osa 9 (2026) | [Luentotallenne, 02.11.2026](https://youtu.be/L2DaWuscC44) | [Kal
 Osa 10 (2026) | [Luentotallenne, 09.11.2026](https://youtu.be/hfR_4Sy4_8E) | [Kalvot 10](https://docs.google.com/presentation/d/1s9s90mtHGK244sMt8wkpMxyJelOBrKElY7W5KfFTWkM/edit?usp=sharing)
 Osa 11 (2026) | [Luentotallenne, 16.11.2026](https://youtu.be/fO--if8TMFc) | [Kalvot 11](https://docs.google.com/presentation/d/1i_9RdM1G_Jw7T0vIdbPZ184kixed1Wvuak9Ly5WbDRc/edit?usp=sharing)
 Osa 12 (2026) | [Luentotallenne, 23.11.2026](https://youtu.be/1JV3cppklkw) | [Kalvot 12](https://docs.google.com/presentation/d/1byzivj48rqz1hRXIjqAOSMbDGchRCdfTtjGOHjkzRSY/edit?usp=sharing)
-Osa 13 (2025) | [Luentotallenne, 02.12.2024](https://youtu.be/2tibs-teA0o)
+Osa 13 (2026) | [Luentotallenne, 30.11.2026](https://youtu.be/ZSQyqe9DKVQ) | [Kalvot 13](https://docs.google.com/presentation/d/1SJpwYhLCeJ4SFLLPSn56ikQTUyMba8hkImO_aNahCq0/edit?usp=sharing)
 Osa 14 | Ei luentoa, projektityö
