@@ -10,26 +10,25 @@ Kurssit suoritetaan ratkomalla tehtäviä ja osallistumalla lopuksi kokeeseen.
 
 ### Ohjelmoinnin perusteiden koepäivät 2026
 
-* ~~Lauantai 07.03.2026~~
-* ~~Lauantai 02.05.2026~~
-* ~~Lauantai 06.06.2026~~
-* ~~Lauantai 18.07.2026~~
-* ~~Lauantai 05.09.2026~~
-* Tiistai 27.10.2026
-* Lauantai 5.12.2026
-* Lauantai 16.1.2027
+- ~~Lauantai 07.03.2026~~
+- ~~Lauantai 02.05.2026~~
+- ~~Lauantai 06.06.2026~~
+- ~~Lauantai 18.07.2026~~
+- ~~Lauantai 05.09.2026~~
+- ~~Tiistai 27.10.2026~~
+- Lauantai 5.12.2026
+- Lauantai 16.1.2027
 
 ### Ohjelmoinnin jatkokurssin koepäivät 2026
 
-* ~~Lauantai 14.03.2026~~
-* ~~Lauantai 09.05.2026~~
-* ~~Lauantai 13.06.2026~~
-* ~~Lauantai 15.08.2026~~
-* ~~Tiistai 20.10.2026~~
-* Tiistai 15.12.2026
-* Lauantai 23.01.2027
-* Lauantai 27.02.2027
-
+- ~~Lauantai 14.03.2026~~
+- ~~Lauantai 09.05.2026~~
+- ~~Lauantai 13.06.2026~~
+- ~~Lauantai 15.08.2026~~
+- ~~Tiistai 20.10.2026~~
+- Tiistai 15.12.2026
+- Lauantai 23.01.2027
+- Lauantai 27.02.2027
 
 ## Tenttiin osallistuminen
 
@@ -41,17 +40,17 @@ Kurssilla saa osallistua halutessaan useampaan kokeeseen. Opintorekisteriin jä�
 
 ## Tentin järjestelyistä
 
-* Tenttiin ei tarvitse ilmoittautua etukäteen.
-* Tentin voi suorittaa koepäivänä **klo 10:00 - 22:00** välisenä aikana.
-* Tentti päättyy viimeistään klo 22:00. Jos haluat käyttää tenttiin maksimiajan, **aloita se viimeistään klo 18:00**.
-* Aikaa tentin tekemiseen on **neljä tuntia**. Jos sinulla on erikseen annettu tenttiin lisäaikaa, aikaa on viisi tuntia. Lisäajasta tulee toimittaa todistus kurssin henkilökunnalle ennen tentin alkua
-* Tehtävät palautetaan samalla tavalla kuin kurssitehtävät.
+- Tenttiin ei tarvitse ilmoittautua etukäteen.
+- Tentin voi suorittaa koepäivänä **klo 10:00 - 22:00** välisenä aikana.
+- Tentti päättyy viimeistään klo 22:00. Jos haluat käyttää tenttiin maksimiajan, **aloita se viimeistään klo 18:00**.
+- Aikaa tentin tekemiseen on **neljä tuntia**. Jos sinulla on erikseen annettu tenttiin lisäaikaa, aikaa on viisi tuntia. Lisäajasta tulee toimittaa todistus kurssin henkilökunnalle ennen tentin alkua
+- Tehtävät palautetaan samalla tavalla kuin kurssitehtävät.
 
 Tarkemmat ohjeet julkaistaan näillä sivuilla ennen koepäivää.
 
 ## 1 + 1 pisteen lisäosiot
 
-Jos olet aikaisemmin suorittanut kurssin Java-versiot hyväksytysti, voit suorittaa 1 + 1 opintopisteen lisäosat. Lisäosien suorittaminen edellyttää kurssin hyväksyttyä suoritusta (tehtäväpisteet ja tentti), mutta arviointi tehdään asteikolla hyväksytty / hylätty. Lisäosan voit suorittaa osallistumalla normaalisti kokeeseen ja täyttämällä kokeen alussa olevan lomakkeen. Lisäsosan rekisteröimiseksi vaaditaan *Helsingin yliopiston tai avoimen yliopiston opiskelijanumero*. Jos et tiedä opiskelijanumeroasi, voit tiedustella sitä avoimesta yliopistosta. Tee tämä hyvissä ajoin ennen koepäivää.
+Jos olet aikaisemmin suorittanut kurssin Java-versiot hyväksytysti, voit suorittaa 1 + 1 opintopisteen lisäosat. Lisäosien suorittaminen edellyttää kurssin hyväksyttyä suoritusta (tehtäväpisteet ja tentti), mutta arviointi tehdään asteikolla hyväksytty / hylätty. Lisäosan voit suorittaa osallistumalla normaalisti kokeeseen ja täyttämällä kokeen alussa olevan lomakkeen. Lisäsosan rekisteröimiseksi vaaditaan _Helsingin yliopiston tai avoimen yliopiston opiskelijanumero_. Jos et tiedä opiskelijanumeroasi, voit tiedustella sitä avoimesta yliopistosta. Tee tämä hyvissä ajoin ennen koepäivää.
 
 ## Kurssin pisteytys
 

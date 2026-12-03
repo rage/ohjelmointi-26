@@ -19,7 +19,7 @@ hide_in_sidebar: false
 #### Tentin toteutus
 
 - Tentti suoritetaan kurssitehtävien tapaan vscode-ympäristössä.
-- Kurssin tentin voi suorittaa 27.10.2026 **klo 10:00-22:00** välisenä aikana.
+- Kurssin tentin voi suorittaa 5.12.2026 **klo 10:00-22:00** välisenä aikana.
 - Tentti päättyy viimeistään klo 22:00. Jos haluat käyttää tenttiin maksimiajan, **aloita se viimeistään klo 18:00**.
 - Aikaa tentin tekemiseen on **neljä tuntia**. Jos sinulla on erikseen annettu tenttiin lisäaikaa, aikaa on viisi tuntia.
 
